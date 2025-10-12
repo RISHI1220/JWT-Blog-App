@@ -1,6 +1,4 @@
 class AuthenticationController < ApplicationController
-  skip_before_action :verify_authenticity_token
-  
   # POST /auth/register
   def register
     user = User.new(user_params)

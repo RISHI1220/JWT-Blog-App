@@ -1,6 +1,5 @@
 class UsersController < ApplicationController
   include Authentication
-  skip_before_action :verify_authenticity_token
   
   # GET /users/profile
   def profile
