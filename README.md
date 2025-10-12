@@ -18,7 +18,7 @@ A Ruby on Rails API-only blog application with custom JWT authentication using R
 
 - **Ruby**: 3.x
 - **Rails**: 7.x
-- **Database**: PostgreSQL
+- **Database**: SQLite
 - **Authentication**: Custom JWT with RSA-256
 - **Password Encryption**: BCrypt
 
